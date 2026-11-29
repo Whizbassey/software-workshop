@@ -1,0 +1,9 @@
+{
+  "lead": {"cli": "agy", "model": "gemini-4-neon-medium", "effort": "medium"},
+  "build": {"cli": "agy", "model": "gemini-4-hydrogen-medium", "effort": "medium", "skill": "/build"},
+  "prove": {"skill": "/prove"},
+  "test": {"skill": "/test"},
+  "review": {"cli": "codex", "model": "gpt-6.2-sol", "effort": "high", "skill": "/review"},
+  "show": {"skill": "/show-me"},
+  "memory": {"skill": "/project-memory"}
+}
